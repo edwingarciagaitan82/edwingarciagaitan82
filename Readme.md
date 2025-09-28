@@ -1,6 +1,6 @@
 <!-- Imagen de portada -->
 <p align="center">
-  <img src="https://via.placeholder.com/1000x250.png?text=Cover+de+Analisis+de+Datos" alt="cover" />
+  <img src="https://github.com/edwingarciagaitan82/edwingarciagaitan82/blob/main/image.jpg" alt="cover" />
 </p>
 
 <!-- Título principal -->
